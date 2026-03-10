@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email pattren</title>
+</head>
+<body aligin="center">
+    <center>
+    <form action="./index2.html">
+    <h1>---EMAIL AND PASSWORD PATTREN---</h1>
+    <label for="email">Enter email*</label>
+    <input type="email" name="email" id="email"  pattern="[a-z\d!@#$%^&*]+@gmail.com" required title="Please enter valid email adress"><br><br>
+    <label for="password">Enter Password*</label>
+    <input type="text" id="password" name="password" pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,16}" required title="please enter password min 8-16 character" ><br>
+    <button type="submit">Submit</button>
+    </form>
+    </center>
+</body>
+</html>
